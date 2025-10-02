@@ -1,0 +1,13 @@
+Flask==2.2.2
+Werkzeug==2.2.2
+Flask-WTF==1.0.0
+Flask-Uploads==0.2.1
+numpy==1.23.3
+opencv-python==4.6.0.66
+scikit-learn==1.1.2
+matplotlib==3.6.0
+requests==2.31.0
+python-dotenv==1.1.1
+semantic-kernel==1.37.0
+Pillow>=10.0.0
+jsonschema==4.21.0

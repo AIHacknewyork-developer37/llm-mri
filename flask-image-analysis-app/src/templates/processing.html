@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processing</title>
+    <meta http-equiv="refresh" content="5"> <!-- auto-refresh every 5s -->
+</head>
+<body>
+    <div class="container">
+        <h1>Processing image...</h1>
+        <p>Your image is being analyzed. This page will refresh every 5 seconds.</p>
+        <p>If it takes too long, you can <a href="{{ url_for('routes.status', filename=filename) }}">refresh now</a>.</p>
+        <img src="{{ image_url }}" alt="Uploaded image" style="max-width:300px; max-height:300px;"/>
+    </div>
+</body>
+</html>

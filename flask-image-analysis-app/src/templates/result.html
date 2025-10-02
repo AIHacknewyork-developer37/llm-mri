@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <title>Image Analysis Result</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Image Analysis Result</h1>
+    <img src="{{ url_for('static', filename='uploads/' + image_filename) }}" alt="Uploaded Image">
+    <h2>Analysis:</h2>
+    <pre>{{ analysis_result }}</pre>
+    <h2>Metadata:</h2>
+    <pre>{{ metadata }}</pre>
+    <a href="{{ url_for('routes.index') }}">Upload another image</a>
+    </div>
+</body>
+</html>
